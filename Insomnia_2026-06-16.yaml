@@ -1,0 +1,133 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Even3 - API
+meta:
+  id: wrk_00da826903de4c4b91f78c1a70bb9310
+  created: 1781264402211
+  modified: 1781264402211
+  description: ""
+collection:
+  - name: Eventos
+    meta:
+      id: fld_6796de8794684b22ac3cb11737ec7170
+      created: 1781270400305
+      modified: 1781270451831
+      sortKey: -1781270400305
+      description: ""
+    children:
+      - url: https://api.even3.com/api/v2/events
+        name: Eventos
+        meta:
+          id: req_f0f4ba6cc3a140d6a08d4f7ca54598a7
+          created: 1781270585726
+          modified: 1781620064515
+          isPrivate: false
+          description: ""
+          sortKey: -1781270585726
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+          - name: Authorization
+            value: "Bearer "
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: https://api.even3.com/api/v2/events
+        name: Entradas Eventos
+        meta:
+          id: req_4c329341996c47e3a5b8e3d3bd8fa007
+          created: 1781270972535
+          modified: 1781620072440
+          isPrivate: false
+          description: ""
+          sortKey: -1781270585676
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+          - name: Authorization
+            value: "Bearer "
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Certificados
+    meta:
+      id: fld_d23356ce68a64e37a7d76be08bafaf9d
+      created: 1781270460307
+      modified: 1781270532787
+      sortKey: -1781270507062
+      description: ""
+  - name: Credenciamento
+    meta:
+      id: fld_10fe1def438a482ab4c3411810516ea0
+      created: 1781270468454
+      modified: 1781270534850
+      sortKey: -1781270507012
+      description: ""
+  - name: Pagamentos
+    meta:
+      id: fld_b35db29b588a4e1bb19b1ce2cfd8103e
+      created: 1781270476523
+      modified: 1781270541584
+      sortKey: -1781270500832.5
+      description: ""
+  - name: Página do evento
+    meta:
+      id: fld_67b7bf786f134aaaa85a27bf63868b85
+      created: 1781270487995
+      modified: 1781270487995
+      sortKey: -1781270487995
+      description: ""
+  - name: Pessoas
+    meta:
+      id: fld_c346b68583d14f218811896ebe7486f0
+      created: 1781270494703
+      modified: 1781270494703
+      sortKey: -1781270494703
+      description: ""
+  - name: Submissões
+    meta:
+      id: fld_d74790f018004a4dac759959cf582249
+      created: 1781270506962
+      modified: 1781270506962
+      sortKey: -1781270506962
+      description: ""
+  - name: Programação
+    meta:
+      id: fld_7ad5679376864b0a9d6c1838f1e47df2
+      created: 1781270570974
+      modified: 1781270570974
+      sortKey: -1781270570974
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_0cb2bf383727c7b1e986955e15e9cbef61d75fe6
+    created: 1781264402229
+    modified: 1781264402229
+environments:
+  name: Base Environment
+  meta:
+    id: env_0cb2bf383727c7b1e986955e15e9cbef61d75fe6
+    created: 1781264402220
+    modified: 1781264402220
+    isPrivate: false
